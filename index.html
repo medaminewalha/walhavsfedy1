@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quit Smoking Challenge - Fedy vs Walha</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="index (1).css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚭 Quit Smoking Challenge</h1>
+            <p>Fedy vs Walha - Stay Strong, Stay Healthy!</p>
+        </header>
+
+        <div class="winner-banner" id="winnerBanner">
+            🏆 Current Leader: <span id="winnerName"></span> 🏆
+        </div>
+
+        <div class="scoreboard">
+            <!-- Fedy's Card -->
+            <div class="player-card" id="fedyCard">
+                <!-- Replace src with actual photo of Fedy -->
+                <img src="index (2).jpg" alt="Fedy" class="player-photo">
+                <h2 class="player-name">Fedy</h2>
+                <div class="score" id="fedyScore">0</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="fedyProgress"></div>
+                </div>
+                <div class="stats">
+                    <div class="stat-box">
+                        <div class="stat-label">Days Clean</div>
+                        <div class="stat-value" id="fedyDays">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Cigarettes</div>
+                        <div class="stat-value" id="fedyCigarettes">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Health</div>
+                        <div class="stat-value" id="fedyHealth">100</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Streak</div>
+                        <div class="stat-value" id="fedyStreak">0</div>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button class="btn btn-success" onclick="addDay('fedy')">✅ Smoke-Free Day</button>
+                    <button class="btn btn-danger" onclick="addCigarette('fedy')">🚬 I Smoked</button>
+                    <button class="btn btn-info" onclick="resetPlayer('fedy')">🔄 Reset</button>
+                </div>
+            </div>
+
+            <!-- Walha's Card -->
+            <div class="player-card" id="walhaCard">
+                <!-- Replace src with actual photo of Walha -->
+                <img src="index (1).jpg" alt="Walha" class="player-photo">
+                <h2 class="player-name">Walha</h2>
+                <div class="score" id="walhaScore">0</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="walhaProgress"></div>
+                </div>
+                <div class="stats">
+                    <div class="stat-box">
+                        <div class="stat-label">Days Clean</div>
+                        <div class="stat-value" id="walhaDays">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Cigarettes</div>
+                        <div class="stat-value" id="walhaCigarettes">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Health</div>
+                        <div class="stat-value" id="walhaHealth">100</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Streak</div>
+                        <div class="stat-value" id="walhaStreak">0</div>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button class="btn btn-success" onclick="addDay('walha')">✅ Smoke-Free Day</button>
+                    <button class="btn btn-danger" onclick="addCigarette('walha')">🚬 I Smoked</button>
+                    <button class="btn btn-info" onclick="resetPlayer('walha')">🔄 Reset</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="motivation">
+            <h3>💪 Daily Motivation</h3>
+            <p id="motivationText">Loading motivation...</p>
+        </div>
+    </div>
+
+    <!-- Link to the JavaScript file -->
+    <script src="index (1).js index.html"></script>
+</body>
+</html>
